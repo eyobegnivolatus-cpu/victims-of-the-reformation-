@@ -5,6 +5,10 @@ export interface ChapterEntry {
   page: number;
 }
 
+const ASSET_BASE = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+
 export const BOOK_META = {
   title: 'Victims of the Reformation',
   author: 'Eyob Ketema',
@@ -14,8 +18,8 @@ export const BOOK_META = {
   yearDisplay: '2019 E.C / 2026 G.C',
   pageCount: 45,
   fileSize: '1.3 MB',
-  pdfPath: '/assets/aistudio/victims_of_the_reformation__4__6bfb2582.pdf',
-  coverPath: '/assets/aistudio/Gemini_Generated_Image_f833e1a7e9b7e984__1__90ce15d7.jpeg',
+  pdfPath: `${ASSET_BASE}assets/aistudio/victims_of_the_reformation__4__6bfb2582.pdf`,
+  coverPath: `${ASSET_BASE}assets/aistudio/Gemini_Generated_Image_f833e1a7e9b7e984__1__90ce15d7.jpeg`,
   downloadFilename: 'Victims-of-the-Reformation-Eyob-Ketema.pdf',
   epigraph: 'And then the lost sheep was found.',
   titleQuote:
