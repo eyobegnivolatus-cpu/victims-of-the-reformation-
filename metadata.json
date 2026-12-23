@@ -1,0 +1,6 @@
+{
+  "name": "Victims of the Reformation",
+  "description": "Free PDF download website for Victims of the Reformation by Eyob Ketema.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
